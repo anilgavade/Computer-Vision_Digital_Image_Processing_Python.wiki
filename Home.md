@@ -1,4 +1,7 @@
 Welcome to the Computer-Vision_Digital_Image_Processing_Python wiki!
+
+***
+
 # Digital Image Processing and Computer Vision
 ## Digital image processing -- DIP focuses on developing a computer system that is able to perform processing on an image. The input of that system is a digital image and the system process that image using efficient algorithms, and gives an image as an output. 
 ###  Computer Vision Includes - image segmentation, object detection, facial recognition, edge detection, pattern detection, image classification, and feature matching.
