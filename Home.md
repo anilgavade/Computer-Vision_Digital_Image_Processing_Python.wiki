@@ -10,3 +10,6 @@ Welcome to the Computer-Vision_Digital_Image_Processing_Python
 ### https://deeplearning.lipingyang.org/computer-vision-resources/
 ### http://szeliski.org/Book/
 ### https://github.com/jbhuang0604/awesome-computer-vision/blob/master/people.md
+### Ref: https://sites.usc.edu/iris-cvlab/
+## Computer vision course Stanford
+### https://www.google.com/search?client=firefox-b-d&sxsrf=AJOqlzU4To4fYWSGAwOmo9-TpufQucJUxg:1678114322315&q=Computer+vision+course+Stanford&sa=X&ved=2ahUKEwj0wcuAx8f9AhXE5XMBHdOcBG8Q1QJ6BAhMEAE
