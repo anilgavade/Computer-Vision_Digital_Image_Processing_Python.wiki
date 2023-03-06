@@ -1,4 +1,4 @@
-Welcome to the Computer-Vision_Digital_Image_Processing_Python wiki!
+Welcome to the Computer-Vision_Digital_Image_Processing_Python 
 
 ***
 # Digital Image Processing and Computer Vision
