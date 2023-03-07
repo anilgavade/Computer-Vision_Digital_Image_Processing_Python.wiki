@@ -13,3 +13,5 @@ Welcome to the Computer-Vision_Digital_Image_Processing_Python
 ### Ref: https://sites.usc.edu/iris-cvlab/
 ## Computer vision course Stanford
 ### https://www.google.com/search?client=firefox-b-d&sxsrf=AJOqlzU4To4fYWSGAwOmo9-TpufQucJUxg:1678114322315&q=Computer+vision+course+Stanford&sa=X&ved=2ahUKEwj0wcuAx8f9AhXE5XMBHdOcBG8Q1QJ6BAhMEAE
+# Syllabus 
+[Image_Processing_6Sem_Core_Sub.pdf](https://github.com/anilgavade/Computer-Vision_Digital_Image_Processing_Python/files/10908694/Image_Processing_6Sem_Core_Sub.pdf)
