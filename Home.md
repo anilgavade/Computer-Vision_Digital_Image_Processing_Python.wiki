@@ -13,6 +13,7 @@ Welcome to the Computer-Vision_Digital_Image_Processing_Python
 ### Ref: https://sites.usc.edu/iris-cvlab/
 ## Computer vision course Stanford
 ### https://www.google.com/search?client=firefox-b-d&sxsrf=AJOqlzU4To4fYWSGAwOmo9-TpufQucJUxg:1678114322315&q=Computer+vision+course+Stanford&sa=X&ved=2ahUKEwj0wcuAx8f9AhXE5XMBHdOcBG8Q1QJ6BAhMEAE
-## Digital Image Processing: https://www.youtube.com/playlist?list=PLuh62Q4Sv7BUf60vkjePfcOQc8sHxmnDX
+## Digital Image Processing: 
+https://www.youtube.com/playlist?list=PLuh62Q4Sv7BUf60vkjePfcOQc8sHxmnDX
 
 
